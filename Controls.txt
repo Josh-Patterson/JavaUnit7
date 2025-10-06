@@ -1,0 +1,10 @@
+1- Touchdown
+2- Field Goal
+3- Timeout
+
+8- Touchdown
+9- Field Goal
+0- Timeout
+
+space- Start/Pause clock
+r- Reset clock
